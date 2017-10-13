@@ -15,7 +15,7 @@ INFOR/DEBUG/WARN/ERROR indicates the error level which represents prefix mark in
 - **TRACE_FUNCTION(pValue)**
 
 the two above macro can record the Enter and Leave event about the specific functions, moreover, the **TRACE_FUNCTION** supports record returned value which type must be int-pointer or DWORD-pointer.
-#### other interfaces:
+#### Other useful interfaces:
 - **WRITE_TRACE_PARAM** record extern information about code file and sentence line 
 - **LOG_ASSERT** perform ASSER() function and record the assert-expression too !
 #### The record file:
@@ -27,9 +27,10 @@ the macro definition *TWINKLE_LOGGER_VERSION* in **TWLogger.h** defines two usag
 
 if no define *TWINKLE_LOGGER_VERSION* or define *TWINKLE_LOGGER_VERSION* as 1, it means: 
  
-Only one logger instance exist in executive program.  
+Only one logger instance can exist in executive program.  
 
-if define *TWINKLE_LOGGER_VERSION* as 2, you can:  
+if define *TWINKLE_LOGGER_VERSION* as 2, you can: 
+ 
 you can create more than one logger instance with different **'logger name'** through invoking *GetLoggerFactory()->GetLoggerProduct(#logger-name#)* interface which would store **'logger-name'** folder separately.
 
 More detail please read the LoggerTest.cpp as a usage demo...
