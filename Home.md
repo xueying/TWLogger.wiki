@@ -1,6 +1,6 @@
 ## Welcome to use The CTWLogger class in your source code.  
 the file **TWLogger.h** and **TWLogger.cpp** is the core implement of logger.  
-you can just Add above two files and **TWSmartPointer.h** to your project, and then you can use it to logger something you want to log.  
+you could Add above two files and **TWSmartPointer.h** to your project, and then use it to logger what you want to log.  
 ### Usage:  
 #### The common log interface:
 - **WRITE_INFO_LOG/PARAM**
@@ -13,6 +13,7 @@ INFOR/DEBUG/WARN/ERROR indicates the error level which represents prefix mark in
 #### The lifttime of function record interface:
 - **LOG_FUNCTION()** 
 - **TRACE_FUNCTION(pValue)**
+
 the two above macro can record the Enter and Leave event about the specific functions, moreover, the **TRACE_FUNCTION** supports record returned value which type must be int-pointer or DWORD-pointer.
 #### other interfaces:
 - **WRITE_TRACE_PARAM** record extern information about code file and sentence line 
