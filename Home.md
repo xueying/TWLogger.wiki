@@ -31,7 +31,7 @@ Only one logger instance can exist in executive program.
 
 if define *TWINKLE_LOGGER_VERSION* as 2, you can: 
  
-you can create more than one logger instance with different **'logger name'** through invoking *GetLoggerFactory()->GetLoggerProduct(#logger-name#)* interface which would store **'logger-name'** folder separately.
+you can create more than one logger instance with different **'logger name'** through invoking `GetLoggerFactory()->GetLoggerProduct(#logger-name#)` interface which would store **'logger-name'** folder separately.
 
 More detail please read the LoggerTest.cpp as a usage demo...
 
